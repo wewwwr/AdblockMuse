@@ -5,16 +5,13 @@
 # убрать правило из источников нельзя, но можно добавить
 # точечную обработку в update_list.py по запросу владельца.
 
-== ICANN (национальные зоны второго уровня): 7 ==
-5g.in
-6g.in
-firm.in
+== ICANN (национальные зоны второго уровня): 4 ==
 jx.cn
 kharkov.ua
 net.ar
 net.kg
 
-== PRIVATE (DynDNS и хостинг-платформы): 100 ==
+== PRIVATE (DynDNS и хостинг-платформы): 88 ==
 16-b.it
 1cooldns.com
 32-b.it
@@ -24,12 +21,8 @@ abrdns.com
 at-band-camp.net
 bumbleshrimp.com
 cc.cd
-ccwu.cc
 cf-ipfs.com
 cfolks.pl
-cloud-ip.cc
-cloudflare-ipfs.com
-cpanel.site
 dfirma.pl
 dkonto.pl
 dnsking.ch
@@ -37,8 +30,6 @@ dnsup.net
 dyndns-work.com
 dynserv.org
 dynuddns.net
-ec.cc
-eu.cc
 fastvps-server.com
 for-some.biz
 for-the.biz
@@ -60,9 +51,7 @@ from-ok.com
 from-or.com
 from-sd.com
 from-wv.com
-ggff.net
 groks-the.info
-gu.cc
 hicam.net
 is-a-chef.net
 is-a-conservative.com
@@ -95,10 +84,7 @@ on-fleek.app
 onthewifi.com
 ownip.net
 pagespeedmobilizer.com
-plesk.page
 pp.ru
-repl.co
-repl.run
 ru.net
 saves-the-whales.com
 sells-it.net
@@ -110,7 +96,6 @@ staticrun.app
 subscribepage.io
 tcp4.me
 try-snowplow.com
-us.cc
 vpndns.net
 webhop.me
 webhop.net
