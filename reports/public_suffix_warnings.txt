@@ -11,7 +11,7 @@ kharkov.ua
 net.ar
 net.kg
 
-== PRIVATE (DynDNS и хостинг-платформы): 88 ==
+== PRIVATE (DynDNS и хостинг-платформы): 96 ==
 16-b.it
 1cooldns.com
 32-b.it
@@ -21,6 +21,7 @@ abrdns.com
 at-band-camp.net
 bumbleshrimp.com
 cc.cd
+ccwu.cc
 cf-ipfs.com
 cfolks.pl
 dfirma.pl
@@ -30,6 +31,9 @@ dnsup.net
 dyndns-work.com
 dynserv.org
 dynuddns.net
+ec.cc
+elf.site
+eu.cc
 fastvps-server.com
 for-some.biz
 for-the.biz
@@ -52,6 +56,7 @@ from-or.com
 from-sd.com
 from-wv.com
 groks-the.info
+gu.cc
 hicam.net
 is-a-chef.net
 is-a-conservative.com
@@ -84,8 +89,10 @@ on-fleek.app
 onthewifi.com
 ownip.net
 pagespeedmobilizer.com
+plesk.page
 pp.ru
 ru.net
+sa.com
 saves-the-whales.com
 sells-it.net
 servebbs.net
@@ -100,3 +107,4 @@ vpndns.net
 webhop.me
 webhop.net
 wmflabs.org
+za.com
