@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-07 10:46 UTC",
-  "suffix_domains": 720437,
-  "previous_suffix_domains": 735551,
-  "domainset_domains": 720437,
+  "generated": "2026-12-08 12:37 UTC",
+  "suffix_domains": 733903,
+  "previous_suffix_domains": 720437,
+  "domainset_domains": 733903,
   "extras_rules": 799,
-  "list_total_rules": 721236,
-  "srs_suffix_domains": 702053,
+  "list_total_rules": 734702,
+  "srs_suffix_domains": 711422,
   "keyword_rules": 273,
   "cidr_rules": 512,
   "sizes": {
-    "my_custom_blocklist.list": 24320391,
-    "my_custom_blocklist.domainset": 14931166,
+    "my_custom_blocklist.list": 24819557,
+    "my_custom_blocklist.domainset": 15255274,
     "my_custom_blocklist_extras.list": 22177,
-    "my_custom_blocklist.mrs": 6063731,
-    "my_custom_blocklist.srs": 5805062
+    "my_custom_blocklist.mrs": 6202449,
+    "my_custom_blocklist.srs": 5892587
   },
   "tools": {
     "mihomo": "Mihomo Meta v1.19.34 linux amd64 with go1.26.11 Wed Nov 11 06:48:42 UTC 2026",
