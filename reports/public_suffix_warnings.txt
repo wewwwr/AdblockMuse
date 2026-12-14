@@ -5,13 +5,14 @@
 # убрать правило из источников нельзя, но можно добавить
 # точечную обработку в update_list.py по запросу владельца.
 
-== ICANN (национальные зоны второго уровня): 4 ==
+== ICANN (национальные зоны второго уровня): 5 ==
+5g.in
 jx.cn
 kharkov.ua
 net.ar
 net.kg
 
-== PRIVATE (DynDNS и хостинг-платформы): 96 ==
+== PRIVATE (DynDNS и хостинг-платформы): 95 ==
 16-b.it
 1cooldns.com
 32-b.it
@@ -84,7 +85,6 @@ mysynology.net
 nflfan.org
 now-dns.net
 now-dns.org
-ntdll.top
 on-fleek.app
 onthewifi.com
 ownip.net
