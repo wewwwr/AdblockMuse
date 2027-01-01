@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-31 08:48 UTC",
-  "suffix_domains": 635745,
-  "previous_suffix_domains": 776334,
-  "domainset_domains": 635745,
+  "generated": "2027-01-01 09:02 UTC",
+  "suffix_domains": 779609,
+  "previous_suffix_domains": 635745,
+  "domainset_domains": 779609,
   "extras_rules": 799,
-  "list_total_rules": 636544,
-  "srs_suffix_domains": 622291,
+  "list_total_rules": 780408,
+  "srs_suffix_domains": 754896,
   "keyword_rules": 273,
   "cidr_rules": 512,
   "sizes": {
-    "my_custom_blocklist.list": 21358746,
-    "my_custom_blocklist.domainset": 13070517,
+    "my_custom_blocklist.list": 26421359,
+    "my_custom_blocklist.domainset": 16262898,
     "my_custom_blocklist_extras.list": 22177,
-    "my_custom_blocklist.mrs": 5453394,
-    "my_custom_blocklist.srs": 5255330
+    "my_custom_blocklist.mrs": 6615902,
+    "my_custom_blocklist.srs": 6278187
   },
   "tools": {
     "mihomo": "Mihomo Meta v1.19.36 linux amd64 with go1.26.12 Thu Dec 24 13:32:49 UTC 2026",
-    "sing-box": "sing-box version 1.14.12"
+    "sing-box": "sing-box version 1.14.13"
   }
 }
